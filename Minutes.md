@@ -1,3 +1,16 @@
+## Jan 14th 2019
+We discussed how issues will be done. 
+https://docs.google.com/document/d/1hwW2rQNN-3rYva0GnEHBnL409c2Y2eEegLX80GfVprA/edit 
+Specifically that commits need to have a reference number to the issues.
+Feature issues will be labeled "feature", "facial-recognition". These will need to be full user stories.
+Bugs, and other labels can also be used.
+
+We also discussed where the meeting room is.
+Starting: 16/01/2019 @ 12:30 PM (America/Montreal)
+Ending: 16/01/2019 @ 2:00 PM (America/Montreal)
+Resource: Webster Library LB-311 (Haiti) - Presentation Practice Room
+
+
 ## Jan 11th 2019
 Feature Ideas
 - Wolfram Alpha Api for equation (wolfram) *
@@ -13,21 +26,6 @@ To do
 
 Questions for TA?
 Can we meet weekly for 30 minutes?
-
-
-## Jan 14th 2019
-We discussed how issues will be done. 
-https://docs.google.com/document/d/1hwW2rQNN-3rYva0GnEHBnL409c2Y2eEegLX80GfVprA/edit 
-Specifically that commits need to have a reference number to the issues.
-Feature issues will be labeled "feature", "facial-recognition". These will need to be full user stories.
-Bugs, and other labels can also be used.
-
-We also discussed where the meeting room is.
-Starting: 16/01/2019 @ 12:30 PM (America/Montreal)
-Ending: 16/01/2019 @ 2:00 PM (America/Montreal)
-Resource: Webster Library LB-311 (Haiti) - Presentation Practice Room
-
-
 
 
 
