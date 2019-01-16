@@ -18,14 +18,6 @@ TODO :
   - Feature Picked : 
       - **Menu Page (Lenses) :** A new "advanced" menu page, providing more functionality in each lens. First lens is QR code.
 
-
-#### Summary
-- Running of current build
-- CI
-- Current Arch (Each release needs a new version of the class diagram / domain model)
-- Same time / Same location
-- Tests for each sprint
-
 ## Jan 14th 2019
 ### We discussed how issues will be done. 
 https://docs.google.com/document/d/1hwW2rQNN-3rYva0GnEHBnL409c2Y2eEegLX80GfVprA/edit 
