@@ -1,5 +1,5 @@
 ## Jan 14th 2019
-We discussed how issues will be done. 
+### We discussed how issues will be done. 
 https://docs.google.com/document/d/1hwW2rQNN-3rYva0GnEHBnL409c2Y2eEegLX80GfVprA/edit 
 Specifically that commits need to have a reference number to the issues.
 Feature issues will be labeled "feature", "facial-recognition". These will need to be full user stories.
@@ -12,7 +12,7 @@ Resource: Webster Library LB-311 (Haiti) - Presentation Practice Room
 
 
 ## Jan 11th 2019
-Feature Ideas
+### Feature Ideas
 - Wolfram Alpha Api for equation (wolfram) *
 - Facial Recognition (ml kit google)
 - Landmark Recognition (ml kit)
@@ -20,12 +20,21 @@ Feature Ideas
 - Facial Filter
 
 To do
-- Find room for next wednesday
+- Find room for next Wednesday
 - read code
 - read up on kotlin
 
 Questions for TA?
 Can we meet weekly for 30 minutes?
 
+## Jan 16th 2019
+### Meeting with TA.  
+TODO :
+- [ ] Make the repo private.
 
-
+- Spring 1 (Jan 30th) : 
+   - Make app run, and show development environment.
+   - Analyze current architecture and produce document. [Example here.](https://github.com/amawai/android-wikipedia-390/wiki/Architecture-Recovery)
+    - Make a backlog.
+    - Pick a feature from backlog and implement it for sprint 2.
+    - Make a mockup for the picked feature.
