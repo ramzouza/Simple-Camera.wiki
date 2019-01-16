@@ -4,11 +4,15 @@ TODO :
 - [ ] Make the repo private.
 
 - Spring 1 (Jan 30th) : 
-   - Make app run, and show development environment.
+   - **Run** the app locally, and **demo** development environment.
    - Analyze current architecture and produce document. [Example here.](https://github.com/amawai/android-wikipedia-390/wiki/Architecture-Recovery)
-    - Make a backlog.
-    - Pick a feature from backlog and implement it for sprint 2.
-    - Make a mockup for the picked feature.
+   - Make a backlog.
+   - Pick a feature from backlog and implement it for sprint 2.
+   - Make a mockup for the picked feature.
+- Meeting after TA :
+  - Feature Picked : 
+      - **Menu Page (Lenses) :** A new "advanced" menu page, providing more functionality in each lens. First lens is QR code.
+
 
 #### Summary
 - Running of current build
