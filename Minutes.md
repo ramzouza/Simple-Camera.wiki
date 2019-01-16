@@ -2,6 +2,11 @@
 ### Meeting with TA.  
 TODO :
 - [ ] Make the repo private.
+- [ ] Get Class Diagrams of current build
+- [ ] Research Wolfram (Comprehensively)
+- [ ] Research ML KIT (Comprehensively)
+- [ ] Backlog of Features
+- [ ] Mockup and Story
 
 - Spring 1 (Jan 30th) : 
    - **Run** the app locally, and **demo** development environment.
