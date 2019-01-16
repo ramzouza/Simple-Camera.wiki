@@ -1,3 +1,22 @@
+## Jan 16th 2019
+### Meeting with TA.  
+TODO :
+- [ ] Make the repo private.
+
+- Spring 1 (Jan 30th) : 
+   - Make app run, and show development environment.
+   - Analyze current architecture and produce document. [Example here.](https://github.com/amawai/android-wikipedia-390/wiki/Architecture-Recovery)
+    - Make a backlog.
+    - Pick a feature from backlog and implement it for sprint 2.
+    - Make a mockup for the picked feature.
+
+#### Summary
+- Running of current build
+- CI
+- Current Arch (Each release needs a new version of the class diagram / domain model)
+- Same time / Same location
+- Tests for each sprint
+
 ## Jan 14th 2019
 ### We discussed how issues will be done. 
 https://docs.google.com/document/d/1hwW2rQNN-3rYva0GnEHBnL409c2Y2eEegLX80GfVprA/edit 
@@ -26,22 +45,3 @@ To do
 
 Questions for TA?
 Can we meet weekly for 30 minutes?
-
-## Jan 16th 2019
-### Meeting with TA.  
-TODO :
-- [ ] Make the repo private.
-
-- Spring 1 (Jan 30th) : 
-   - Make app run, and show development environment.
-   - Analyze current architecture and produce document. [Example here.](https://github.com/amawai/android-wikipedia-390/wiki/Architecture-Recovery)
-    - Make a backlog.
-    - Pick a feature from backlog and implement it for sprint 2.
-    - Make a mockup for the picked feature.
-
-#### Summary
-- Running of current build
-- CI
-- Current Arch (Each release needs a new version of the class diagram / domain model)
-- Same time / Same location
-- Tests for each sprint
