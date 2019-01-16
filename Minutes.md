@@ -38,3 +38,10 @@ TODO :
     - Make a backlog.
     - Pick a feature from backlog and implement it for sprint 2.
     - Make a mockup for the picked feature.
+
+#### Summary
+- Running of current build
+- CI
+- Current Arch (Each release needs a new version of the class diagram / domain model)
+- Same time / Same location
+- Tests for each sprint
