@@ -1,0 +1,4 @@
+### Page where team members can add useful links, resources that can be pertinent to others...
+
+* ML Kit : [Basics](https://firebase.google.com/docs/ml-kit/?authuser=0#how_does_it_work)
+* ML Kit : [Facial recognition](https://firebase.google.com/docs/ml-kit/android/detect-faces?authuser=0)
