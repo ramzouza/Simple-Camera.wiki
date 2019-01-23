@@ -8,4 +8,4 @@
 
 [Minutes](https://github.com/YannCedric/Simple-Camera/wiki/Minutes)
 
-[important information] (https://github.com/YannCedric/Simple-Camera/wiki/Important-Information)
+[important information](https://github.com/YannCedric/Simple-Camera/wiki/Important-Information)
