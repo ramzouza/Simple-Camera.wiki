@@ -2,7 +2,9 @@
 ### Meeting with TA.
 - He approved 1st feature (Barcode scanning)
 - Contribution should be equally distributed after each releases (commits, documentation, etc.)
-- 
+- Sprint 2 ends next week (Wednesday) : need mockups, need running CI and working app
+- Release 1 Meeting : Wednesday Feb 13th 2019
+
 
 ## Jan 16th 2019
 ### Meeting with TA.  
