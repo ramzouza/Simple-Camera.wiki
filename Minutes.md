@@ -1,12 +1,16 @@
-## Jan 23rd 2019
+## Jan 23th 2019
 ### Meeting with TA.
+Discussed the SmartHub with TA
+- [ ] Mockup and Story for the QR code Reader
+- [ ] Show Travis CI works
+- [ ] Demo application on android studio and on a Cell Phone   
+- [ ] Architecture for current version 
+
 - He approved 1st feature (Bar/QR code scanner)
-- Contribution should be equally distributed after each releases (commits, documentation, etc.)
-- Sprint 2 ends next week (Wednesday) : need mock-ups, need running CI and working app
-- Release 1 Meeting : Wednesday Feb 13th 2019
+
+### future meeting 
 - End of Sprint 2 Meeting (with TA) : Tuesday Feb 12th 2019
 - Still don't know whether report needs to be completed for Feb 13th's meeting
-
 
 ## Jan 16th 2019
 ### Meeting with TA.  
