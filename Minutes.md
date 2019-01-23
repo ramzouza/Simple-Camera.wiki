@@ -4,6 +4,7 @@
 - Contribution should be equally distributed after each releases (commits, documentation, etc.)
 - Sprint 2 ends next week (Wednesday) : need mock-ups, need running CI and working app
 - Release 1 Meeting : Wednesday Feb 13th 2019
+- End of Sprint 2 Meeting (with TA) : Tuesday Feb 12th 2019
 - Still don't know whether report needs to be completed for Feb 13th's meeting
 
 
