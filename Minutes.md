@@ -1,3 +1,9 @@
+## Jan 23rd 2019
+### Meeting with TA.
+- He approved 1st feature (Barcode scanning)
+- Contribution should be equally distributed after each releases (commits, documentation, etc.)
+- 
+
 ## Jan 16th 2019
 ### Meeting with TA.  
 TODO :
