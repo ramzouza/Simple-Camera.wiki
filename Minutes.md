@@ -8,7 +8,7 @@ TODO :
 - [ ] Backlog of Features
 - [ ] Mockup and Story
 
-- Spring 1 (Jan 30th) : 
+- Sprint 1 (Jan 30th) : 
    - **Run** the app locally, and **demo** development environment.
    - Analyze current architecture and produce document. [Example here.](https://github.com/amawai/android-wikipedia-390/wiki/Architecture-Recovery)
    - Make a backlog.
