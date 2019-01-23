@@ -1,7 +1,7 @@
 ## Jan 23th 2019
 ### Meeting with TA.
 Discussed the SmartHub with TA
-- [ ] Mockup and Story for the QR code scanner
+- [ ] Mockup and Story for the QR/bar code scanner
 - [ ] Show Travis CI works
 - [ ] Demo application on android studio and on a Cell Phone   
 - [ ] Architecture for current version 
