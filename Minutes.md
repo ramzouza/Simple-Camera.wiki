@@ -2,8 +2,8 @@
 ### Meeting with TA.
 Discussed the SmartHub with TA
 - [ ] Mockup and Story for the QR/bar code scanner
-- [ ] Show Travis CI works
-- [ ] Demo application on android studio and on a Cell Phone   
+- [x] Show Travis CI works
+- [x] Demo application on android studio and on a Cell Phone   
 - [ ] Architecture for current version 
 
 - He approved 1st feature (Bar/QR code scanner)
@@ -15,7 +15,7 @@ Discussed the SmartHub with TA
 ## Jan 16th 2019
 ### Meeting with TA.  
 TODO :
-- [ ] Make the repo private.
+- [x] Make the repo private.
 - [ ] Get Class Diagrams of current build
 - [ ] Research Wolfram (Comprehensively)
 - [ ] Research ML KIT (Comprehensively)
