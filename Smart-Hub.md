@@ -5,23 +5,22 @@
 ## Story
 Name: Smart Hub
 
-Story: 
+Story: As a camera user, I want to be able to access a set of lenses   
 
-Story Points: 
+Story Points: 15
 
-Priority: 
+Priority: High
 
-Risk: 
+Risk: High
 
-Ideal Time:
-
+Ideal Time: 12 hours 
+ 
 ## Unit Tests
 
 
 ## Demo Steps
 1. Open application.
-2. Press the 'Smart Hub Button' to enter an advanced view. 
-3. Now , you have various lens ( for example : QR code )
+2. Press the 'Smart Hub Button' to enter the smart view. 
 
 ## Mock-up
 
