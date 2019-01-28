@@ -9,7 +9,7 @@ Story: As a camera user, I want to be able to scan bar codes so that I can be au
 
 Story Points: [Planning Poker]
 
-Write the priority or value [Planning Poker]
+Write the priority or value: [Planning Poker]
 
 Risk: [Planning Poker]
 
