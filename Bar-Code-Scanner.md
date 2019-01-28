@@ -1,4 +1,4 @@
-[ ] TA sign-off
+- [ ] TA sign-off
 
 ## Class Diagrams
 
