@@ -1,7 +1,7 @@
 ## Features
 [Bar Code Scanner](https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
 
-[Smart Hub] (https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
+[Smart Hub](https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
 
 ## Misc
 [Issues Template](https://github.com/YannCedric/Simple-Camera/wiki/Issues-Template)
