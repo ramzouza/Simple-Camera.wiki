@@ -15,13 +15,6 @@ Risk: Medium
 
 Ideal Time: 8 hours
 
-EXTRA:
-[x] Assign each story to a feature (label)
-
-[x] Assign the ones you are planning to work on to a Iteration (milestone)
-
-[x] Estimate the ideal time of the related tasks
-
 ## Unit Tests
 
 
