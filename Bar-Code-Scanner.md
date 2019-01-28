@@ -29,7 +29,6 @@ Ideal Time: 8 hours
 ## Mock-up
 ![](https://i.imgur.com/nuu1ba5.png)
 
-![](https://i.imgur.com/aFelnlk.png)
 
 ## Linked Commits
 Story Id: #2
