@@ -5,7 +5,7 @@
 ## Story
 Name: Bar Code Scanner
 
-Story: As a camera user, I want to be able to scan bar codes so that I can be automatically linked to websites.
+Story: As a camera user, I want to be able to scan bar codes so that I can be automatically redirected to websites.
 
 Story Points: [Planning Poker]
 
