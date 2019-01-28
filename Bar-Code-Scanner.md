@@ -27,7 +27,7 @@ Ideal Time: 8 hours
 6. Click Ok to visit the site.
 
 ## Mock-up
-![](https://i.imgur.com/d17dk5r.png)
+![](https://i.imgur.com/nuu1ba5.png)
 
 ## Linked Commits
 Story Id: #2
