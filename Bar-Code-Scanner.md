@@ -20,7 +20,7 @@ Ideal Time: 8 hours
 
 ## Demo Steps
 1. Open application.
-2. Press the 'Smart Hub Button' to enter an advanced view. 
+2. Press the 'Smart Hub Button' to enter the smart view. 
 3. Select the bar code lens.
 4. Click the 'action button' to evaluate the QR code in the view. 
 5. If the QR code is valid, a pop-up goes on screen asking if you want to visit the site.
