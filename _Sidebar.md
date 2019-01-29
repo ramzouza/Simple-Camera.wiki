@@ -3,7 +3,8 @@
 
 [Bar Code Scanner](https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
 
-
+## Architecture
+[Initial Architecture of System](https://github.com/ramzouza/Simple-Camera/wiki/Architecture)
 
 ## Misc
 [Issues Template](https://github.com/YannCedric/Simple-Camera/wiki/Issues-Template)
