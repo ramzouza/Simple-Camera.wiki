@@ -1,6 +1,7 @@
 - [ ] TA sign-off
 
 ## Class Diagrams
+https://github.com/ramzouza/Simple-Camera/wiki/Architecture
 
 ## Story
 Name: Smart Hub
@@ -28,5 +29,3 @@ Ideal Time: 12 hours
 
 ## Linked Commits
 Story Id: #7
-
-## Discussion
