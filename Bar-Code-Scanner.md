@@ -1,6 +1,7 @@
 - [ ] TA sign-off
 
 ## Class Diagrams
+https://github.com/ramzouza/Simple-Camera/wiki/Architecture
 
 ## Story
 Name: Bar Code Scanner
