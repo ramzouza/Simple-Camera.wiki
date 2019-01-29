@@ -34,4 +34,3 @@ Ideal Time: 8 hours
 ## Linked Commits
 Story Id: #2
 
-## Discussion
