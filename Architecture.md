@@ -1,2 +1,2 @@
 ## Current Architecture of System (Sprint 1)
-![Architecture](https://imgur.com/wvU79mn)
+![Architecture](https://i.imgur.com/wvU79mn.png)
