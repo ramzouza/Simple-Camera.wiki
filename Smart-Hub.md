@@ -27,6 +27,6 @@ Ideal Time: 12 hours
 ![](https://i.imgur.com/aFelnlk.png)
 
 ## Linked Commits
-Story Id: #2
+Story Id: #7
 
 ## Discussion
