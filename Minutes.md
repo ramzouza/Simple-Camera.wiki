@@ -1,3 +1,16 @@
+## February 6th 2019
+### Meeting with TA
+
+next meeting is Monday 11th February at 1 PM 
+can have at least 3 individual present at the demonstration with the professor 
+3 types of test, Unit test & accepting test. Application build successfully   
+
+The only test that need to run on Travis CI are the Unit test 
+Acceptance test do not run on the server, but need to be in the table in the project.
+UI test  will be run with the TA
+
+Backlog features are due for the release planning 
+
 ## Jan 23th 2019
 ### Meeting with TA.
 Discussed the SmartHub with TA
