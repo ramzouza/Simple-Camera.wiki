@@ -2,11 +2,11 @@
 
 ### Potential Backlog 
 - Landmark Recognition (ml kit) 
-- Detect item  111
+- Detect item  
 - hyperlink scanner  
-- editing picture (filter) 11  
+- editing picture (filter) 
 - option to slow mode the video 
-- meme creator 11
+- meme creator 
 
 ### Meeting with TA
 
