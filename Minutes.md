@@ -1,16 +1,12 @@
 ## February 6th 2019
 
 ### Potential Backlog 
-- Facial Recognition (ml kit google) 
-- Landmark Recognition (ml kit)
-- Facial Filter
-- detect item  
-- hyperlink scanner
-- editing picture (filter)  
-- option to slow mode the video
-- meme creator
-
-
+- Landmark Recognition (ml kit) 
+- Detect item  111
+- hyperlink scanner  
+- editing picture (filter) 11  
+- option to slow mode the video 
+- meme creator 11
 
 ### Meeting with TA
 
