@@ -1,4 +1,17 @@
 ## February 6th 2019
+
+### Potential Backlog 
+- Facial Recognition (ml kit google) 
+- Landmark Recognition (ml kit)
+- Facial Filter
+- detect item  
+- hyperlink scanner
+- editing picture (filter)  
+- option to slow mode the video
+- meme creator
+
+
+
 ### Meeting with TA
 
 next meeting is Monday 11th February at 1 PM 
@@ -60,7 +73,6 @@ Resource: Webster Library LB-311 (Haiti) - Presentation Practice Room
 
 ## Jan 11th 2019
 ### Feature Ideas
-- Wolfram Alpha Api for equation (wolfram) *
 - Facial Recognition (ml kit google)
 - Landmark Recognition (ml kit)
 - QR Code Recognition (ml kit)
