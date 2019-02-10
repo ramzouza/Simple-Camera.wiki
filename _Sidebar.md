@@ -3,6 +3,8 @@
 
 [Bar Code Scanner](https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
 
+[Detect Object](https://github.com/ramzouza/Simple-Camera/wiki/Detect-Object)
+
 ## Architecture
 [Initial Architecture of System](https://github.com/ramzouza/Simple-Camera/wiki/Architecture)
 
