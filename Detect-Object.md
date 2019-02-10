@@ -6,7 +6,7 @@ https://github.com/ramzouza/Simple-Camera/wiki/Architecture
 ## Story
 Name: Detect Object
 
-Story: As a camera user, I want to be able to scan and detect any object so that I can automatically recognize them.
+Story: As a camera user, I want to be able to scan and detect any object so that I can learn more about it.
 
 Story Points: 20
 
