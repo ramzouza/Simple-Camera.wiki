@@ -1,20 +1,20 @@
-- [x] TA sign-off
+- [] TA sign-off
 
 ## Class Diagrams
 https://github.com/ramzouza/Simple-Camera/wiki/Architecture
 
 ## Story
-Name: Bar Code Scanner
+Name: Detect Object
 
-Story: As a camera user, I want to be able to scan bar codes so that I can be automatically redirected to websites.
+Story: As a camera user, I want to be able to scan and detect any object so that I can automatically recognize them.
 
-Story Points: 10
+Story Points: 20
 
-Priority: Medium
+Priority: High
 
 Risk: Medium
 
-Ideal Time: 8 hours
+Ideal Time: 12 hours
 
 ## Unit Tests
 
@@ -22,10 +22,9 @@ Ideal Time: 8 hours
 ## Demo Steps
 1. Open application.
 2. Press the 'Smart Hub Button' to enter the smart view. 
-3. Select the bar code lens.
-4. Click the 'action button' to evaluate the QR code in the view. 
-5. If the QR code is valid, a pop-up goes on screen asking if you want to visit the site.
-6. Click Ok to visit the site.
+3. Select the detect object lens.
+4. Click the 'action button' to scan the object in the view. 
+5. If the object is recognized, a pop-up goes on screen displaying the name of the product in question.
 
 ## Mock-up
 ![](https://i.imgur.com/76QKaqy.png)
