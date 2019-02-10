@@ -1,7 +1,7 @@
 ## Features
 [Smart Hub](https://github.com/ramzouza/Simple-Camera/wiki/Smart-Hub)
 
-[Bar Code Scanner](https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
+[QR Code Scanner](https://github.com/YannCedric/Simple-Camera/wiki/Bar-Code-Scanner)
 
 [Detect Object](https://github.com/ramzouza/Simple-Camera/wiki/Detect-Object)
 
