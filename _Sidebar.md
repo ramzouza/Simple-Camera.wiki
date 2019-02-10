@@ -6,8 +6,8 @@
 [Detect Object](https://github.com/ramzouza/Simple-Camera/wiki/Detect-Object)
 
 ## Architecture
-[Initial Architecture of System](https://github.com/ramzouza/Simple-Camera/wiki/Architecture)
-
+[Architecture (Sprint 1)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture)
+[Architecture (Sprint 2)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Sprint-2))
 ## Misc
 [Issues Template](https://github.com/ramzouza/Simple-Camera/wiki/Issues-Template)
 
