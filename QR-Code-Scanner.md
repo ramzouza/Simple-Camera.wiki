@@ -4,7 +4,7 @@
 https://github.com/ramzouza/Simple-Camera/wiki/Architecture
 
 ## Story
-Name: Bar Code Scanner
+Name: QR Code Scanner
 
 Story: As a camera user, I want to be able to scan bar codes so that I can be automatically redirected to websites.
 
