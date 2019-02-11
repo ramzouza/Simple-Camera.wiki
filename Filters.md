@@ -3,7 +3,7 @@
 ## Story
 Name: Image Filters
 
-Story: As a camera user, I want to be able to put filters on my pictures.
+Story: As a camera user, I want to be able to apply filters to my pictures.
 
 Story Points: 15
 
