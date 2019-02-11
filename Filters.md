@@ -6,7 +6,7 @@ https://github.com/ramzouza/Simple-Camera/wiki/Architecture
 ## Story
 Name: Image Filters
 
-Story: As a camera user, I want to be able to put filters on my picture.
+Story: As a camera user, I want to be able to put filters on my pictures.
 
 Story Points: 15
 
