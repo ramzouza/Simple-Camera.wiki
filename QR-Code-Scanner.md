@@ -21,8 +21,13 @@ Ideal Time: 8 hours
 
 | Step | Test Steps	| Expected Results| Actual Results	| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-|1| As any `user`, I want to be able to `view, sort and visit` questions that other's have asked so that I can `view answers` to questions.           	| 20       | Low | High |
-
+|1|Open SimpleCamera application|  opens      |  |  |
+|2|Click the settings icon (gear)| opens       |  |  |
+|3|Click the SmartHub icon | opens       |  |  |
+|4|Select the QR Scanner lens|  opens |  |  |
+|5|Scan a QR Code| scan and recognize     |  |  |
+|6|Pop-up appears with the URL of the code| pops up        |  |  |
+|7|User decides to follow the URL to their default browser or return to the smart hub | proceed/cancel (user input)        |  |  |
 
 
 ## Demo Steps
