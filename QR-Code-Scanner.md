@@ -19,6 +19,12 @@ Ideal Time: 8 hours
 ## Unit Tests
 
 
+| Step | Test Steps	| Expected Results| Actual Results	| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|1| As any `user`, I want to be able to `view, sort and visit` questions that other's have asked so that I can `view answers` to questions.           	| 20       | Low | High |
+
+
+
 ## Demo Steps
 1. Open application.
 2. Press the 'Smart Hub Button' to enter the smart view. 
