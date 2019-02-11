@@ -5,6 +5,8 @@
 
 [Detect Object](https://github.com/ramzouza/Simple-Camera/wiki/Detect-Object)
 
+[Image Filter](https://github.com/ramzouza/Simple-Camera/wiki/Filters)
+
 ## Architecture
 [Architecture (Sprint 1)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Sprint-1))
 
