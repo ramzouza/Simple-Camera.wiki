@@ -18,6 +18,8 @@ Ideal Time: 12 hours
  
 ## Unit Tests
 
+## Acceptance Tests
+![acceptancetesting 7](https://user-images.githubusercontent.com/25437099/52539212-79c00280-2d49-11e9-863f-e1c3b6dc8791.png)
 
 ## Demo Steps
 1. Open application.
