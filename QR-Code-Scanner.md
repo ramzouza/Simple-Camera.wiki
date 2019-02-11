@@ -18,7 +18,7 @@ Ideal Time: 8 hours
 
 ## Unit Tests
 
-
+## Acceptance Tests
 | Step | Test Steps	| Expected Results| Actual Results	| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 |1|Open SimpleCamera application|  opens      | opened | pass |
