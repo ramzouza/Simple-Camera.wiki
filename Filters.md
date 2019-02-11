@@ -28,7 +28,7 @@ Ideal Time: 10 hours
 6. Scroll the menu filter to put a filter on the picture.
 
 ## Mock-up
-![](URL)
+![](https://i.imgur.com/SbLlX9K.png)
 
 
 ## Linked Commits
