@@ -21,13 +21,13 @@ Ideal Time: 8 hours
 
 | Step | Test Steps	| Expected Results| Actual Results	| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-|1|Open SimpleCamera application|  opens      |  |  |
-|2|Click the settings icon (gear)| opens       |  |  |
-|3|Click the SmartHub icon | opens       |  |  |
-|4|Select the QR Scanner lens|  opens |  |  |
-|5|Scan a QR Code| scan and recognize     |  |  |
-|6|Pop-up appears with the URL of the code| pops up        |  |  |
-|7|User decides to follow the URL to their default browser or return to the smart hub | proceed/cancel (user input)        |  |  |
+|1|Open SimpleCamera application|  opens      | opened | pass |
+|2|Click the settings icon (gear)| opens       | opened  | pass  |
+|3|Click the SmartHub icon | opens       |  opened | pass  |
+|4|Select the QR Scanner lens|  opens | opened  |pass   |
+|5|Scan a QR Code| scan and recognize     | scanned and recognized | pass  |
+|6|Pop-up appears with the URL of the code| pops up        | appears  |  pass |
+|7|User decides to follow the URL to their default browser or return to the smart hub | proceed/cancel (user input)        | proceed/cancel | pass  |
 
 
 ## Demo Steps
