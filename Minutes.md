@@ -7,6 +7,7 @@ For release 2
 - [ ] Fix bugs
 - [x] Book appointment : Wed Mar 20th 4:45PM
 - [ ] 1 feature is OK in Sprint 4 : Meme Generator
+- [ ] Next TA meeting next Wednesday
 
 ## February 6th 2019
 
