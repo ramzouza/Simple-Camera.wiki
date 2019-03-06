@@ -1,3 +1,13 @@
+## March 6th 2019
+
+### Meeting with TA
+
+For release 2
+- [ ] Write tests (UI and Unit Testing : functions of features, etc.)
+- [ ] Fix bugs
+- [x] Book appointment : Wed Mar 20th 4:45PM
+- [ ] 1 feature is OK in Sprint 4 : Meme Generator
+
 ## February 6th 2019
 
 ### Potential Backlog 
