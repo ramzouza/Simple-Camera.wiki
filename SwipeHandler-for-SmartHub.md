@@ -24,6 +24,7 @@ Ideal Time: 4 hours
 
 ## Mock-up
 To access the SmartHub
+
 ![](https://imgur.com/EM413rn.png)
 
 To return to the Main Menu
