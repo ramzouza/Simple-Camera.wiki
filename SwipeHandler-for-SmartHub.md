@@ -23,7 +23,7 @@ Ideal Time: 4 hours
 3. Swipe left to return to the Main Menu. 
 
 ## Mock-up
-![](https://imgur.com/EM413rn)
+![](https://imgur.com/EM413rn.png)
 
 
 ## Linked Commits
