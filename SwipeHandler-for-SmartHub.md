@@ -33,7 +33,7 @@ To return to the Main Menu
 
 
 ## Linked Commits
-https://github.com/ramzouza/Simple-Camera/issues/2
+https://github.com/ramzouza/Simple-Camera/issues/33
 
-Story Id: #2
+Story Id: #33
 
