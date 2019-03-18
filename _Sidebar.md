@@ -7,6 +7,8 @@
 
 [Image Filter](https://github.com/ramzouza/Simple-Camera/wiki/Filters)
 
+[Swipe Handler](https://github.com/ramzouza/Simple-Camera/wiki/SwipeHandler-for-SmartHub)
+
 ## Architecture
 [Architecture (Sprint 1)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Sprint-1))
 
