@@ -19,8 +19,8 @@ Ideal Time: 4 hours
 
 ## Demo Steps
 1. Open application.
-2. Swipe right to enter the Smart Hub. 
-3. Swipe left to return to the Main Menu. 
+2. Swipe right to enter the Smart Hub. Swiping right again will not bring the user back to the Main Menu.
+3. Swipe left to return to the Main Menu. Swiping left will not bring the user to the Smart Hub.
 
 ## Mock-up
 To access the SmartHub
