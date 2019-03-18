@@ -1,0 +1,33 @@
+
+## Class Diagrams
+https://github.com/ramzouza/Simple-Camera/wiki/Architecture
+
+## Story
+Name: SwipeHandlers for the Smart Hub
+
+Story: As a camera user, I want to be able to access the SmartHub by swiping right and going back to the main menu by swiping left.
+
+Story Points: 7
+
+Priority: Medium
+
+Risk: Medium
+
+Ideal Time: 4 hours
+
+## Unit Tests
+
+## Demo Steps
+1. Open application.
+2. Swipe right to enter the Smart Hub. 
+3. Swipe left to return to the Main Menu. 
+
+## Mock-up
+![](https://imgur.com/EM413rn)
+
+
+## Linked Commits
+https://github.com/ramzouza/Simple-Camera/issues/2
+
+Story Id: #2
+
