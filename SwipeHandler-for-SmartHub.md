@@ -23,7 +23,12 @@ Ideal Time: 4 hours
 3. Swipe left to return to the Main Menu. 
 
 ## Mock-up
+To access the SmartHub
 ![](https://imgur.com/EM413rn.png)
+
+To return to the Main Menu
+![](https://imgur.com/mM7fBaq.png)
+
 
 
 ## Linked Commits
