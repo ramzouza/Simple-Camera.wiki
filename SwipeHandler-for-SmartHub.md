@@ -28,6 +28,7 @@ To access the SmartHub
 ![](https://imgur.com/EM413rn.png)
 
 To return to the Main Menu
+
 ![](https://imgur.com/mM7fBaq.png)
 
 
