@@ -28,7 +28,7 @@ Ideal Time: 10 hours
 6. Click the 'share' button if wanted
 
 ## Mock-up
-![]()
+![](https://i.imgur.com/hFO9At7.jpg)
 
 
 ## Linked Commits
