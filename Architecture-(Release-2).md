@@ -1,4 +1,4 @@
-## Main Modification for System Architecture (Release 2)
+## Main Modification For System Architecture (Release 2)
 
 ### Architecture
 ![Architecture](https://i.imgur.com/gIu2Aak.png)
