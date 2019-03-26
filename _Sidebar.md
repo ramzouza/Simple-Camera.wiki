@@ -14,6 +14,9 @@
 
 [Architecture (Sprint 2)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Sprint-2))
 
+[Architecture (Release 2)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Release-2))
+
+
 ## Misc
 [Issues Template](https://github.com/ramzouza/Simple-Camera/wiki/Issues-Template)
 
