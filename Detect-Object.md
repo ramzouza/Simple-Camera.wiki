@@ -18,6 +18,16 @@ Ideal Time: 12 hours
 
 ## Unit Tests
 
+## Acceptance Tests
+| Step | Test Steps	| Expected Results| Actual Results	| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|1|Open SimpleCamera application|  opens      | opened | pass |
+|2|Click the settings icon (gear)| opens       | opened  | pass  |
+|3|Click the SmartHub icon | opens       |  opened | pass  |
+|4|Select the detect object lens|  opens | opened  |pass   |
+|5|Take a picture of the desired object| scan and recognize     | scanned and recognized | pass  |
+|6|Pop-up appears with a short description, JSON data, and link to wikipedia| pops up        | appears  |  pass |
+|7|User decides to follow the URL to their default browser or return to the smart hub | proceed/cancel (user input)        | cancel/JSON/Wikipedia | pass  |
 
 ## Demo Steps
 1. Open application.
