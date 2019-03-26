@@ -16,6 +16,16 @@ Risk: Medium
 Ideal Time: 4 hours
 
 ## Unit Tests
+## Acceptance Tests
+| Step | Test Steps	| Expected Results| Actual Results	| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|1|Open SimpleCamera application|  opens      | opened | pass |
+|2|Click the settings icon (gear)| opens       | opened  | pass  |
+|3|Click the SmartHub icon | opens       |  opened | pass  |
+|4|Select the QR Scanner lens|  opens | opened  |pass   |
+|5|Scan a QR Code| scan and recognize     | scanned and recognized | pass  |
+|6|Pop-up appears with the URL of the code| pops up        | appears  |  pass |
+|7|User decides to follow the URL to their default browser or return to the smart hub | proceed/cancel (user input)         proceed/cancel | pass  |
 
 ## Demo Steps
 1. Open application.
