@@ -15,6 +15,16 @@ Ideal Time: 10 hours
 
 ## Unit Tests
 
+## Acceptance Tests
+| Step | Test Steps	| Expected Results| Actual Results	| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|1|Open SimpleCamera application|  opens      | opened | pass |
+|2|Click the settings icon (gear)| opens       | opened  | pass  |
+|3|Click the SmartHub icon | opens       |  opened | pass  |
+|4|Select the Filter lens|  opens | opened  |pass   |
+|5|Apply the desired filter| modify picture     | modified | pass  |
+|6|Save the picture | saves pic         | saved  |  pass |
+|7|Click on back to return to SmartHub  | returns | returned | pass  |
 
 ## Demo Steps
 1. Open application.
