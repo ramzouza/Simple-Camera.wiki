@@ -23,7 +23,7 @@ Ideal Time: 10 hours
 |3|Click the SmartHub icon | opens       |  opened | pass  |
 |4|Select the Filter lens|  opens | opened  |pass   |
 |5|Apply the desired filter| modify picture     | modified | pass  |
-|6|Save the picture | saves pic         | saved  |  pass |
+|6|Save the picture | saves pic         | sometimes does sometimes doesn't  |  bug (to be fixed next sprint) |
 |7|Click on back to return to SmartHub  | returns | returned | pass  |
 
 ## Demo Steps
