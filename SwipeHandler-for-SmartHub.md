@@ -21,11 +21,10 @@ Ideal Time: 4 hours
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 |1|Open SimpleCamera application|  opens      | opened | pass |
 |2|Click the settings icon (gear)| opens       | opened  | pass  |
-|3|Click the SmartHub icon | opens       |  opened | pass  |
-|4|Select the QR Scanner lens|  opens | opened  |pass   |
-|5|Scan a QR Code| scan and recognize     | scanned and recognized | pass  |
-|6|Pop-up appears with the URL of the code| pops up        | appears  |  pass |
-|7|User decides to follow the URL to their default browser or return to the smart hub | proceed/cancel (user input)         proceed/cancel | pass  |
+|3|Enable swiping navigation | toggles       |  toggled | pass  |
+|4|Swipe right to enter the SmartHub| enters hub | entered  |pass   |
+|5|Swipe left to return to main view| returns    |returned  | pass  |
+
 
 ## Demo Steps
 1. Open application.
