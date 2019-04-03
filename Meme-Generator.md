@@ -24,8 +24,8 @@ Ideal Time: 10 hours
 2. Press the 'Smart Hub Button' to enter the smart view. 
 3. Select the meme generator lens.
 4. Select an image from the gallery.
-5. Click the 'action' button to add text to the image.
-6. Click the 'share' button if wanted
+5. Tap on the image to add text.
+6. Click the 'share' button if wanted.
 
 ## Mock-up
 ![](https://i.imgur.com/hFO9At7.jpg)
