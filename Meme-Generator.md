@@ -32,7 +32,7 @@ Ideal Time: 10 hours
 
 
 ## Linked Commits
+https://github.com/ramzouza/Simple-Camera/issues/15
 
-
-Story Id: 
+Story Id: #15
 
