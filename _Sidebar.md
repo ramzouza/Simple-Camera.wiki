@@ -11,6 +11,9 @@
 
 [Meme Generator](https://github.com/ramzouza/Simple-Camera/wiki/Meme-Generator)
 
+[Hyperlink Scanner](https://github.com/ramzouza/Simple-Camera/wiki/Hyperlink-Scanner)
+
+
 ## Architecture
 [Architecture (Sprint 1)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Sprint-1))
 
