@@ -1,4 +1,4 @@
-- [ ] TA sign-off
+- [x] TA sign-off
 
 ## Class Diagrams
 https://github.com/ramzouza/Simple-Camera/wiki/Architecture
