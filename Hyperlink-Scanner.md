@@ -37,7 +37,7 @@ Ideal Time: 12 hours
 5. If the hyperlink is recognized, a pop-up goes on screen displaying the name of the hyperlink in question with a button to visit it.
 
 ## Mock-up
-![](https://imgur.com/7coYFuA.png)
+![](https://imgur.com/D46Ujw6.png)
 
 ## Linked Commits
 https://github.com/ramzouza/Simple-Camera/issues/4
