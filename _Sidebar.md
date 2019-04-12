@@ -32,3 +32,5 @@
 [Minutes](https://github.com/ramzouza/Simple-Camera/wiki/Minutes)
 
 [Important information](https://github.com/ramzouza/Simple-Camera/wiki/Important-Information)
+
+[Android Performance Monitoring](https://github.com/ramzouza/Simple-Camera/wiki/Android-Performance-Monitoring)
