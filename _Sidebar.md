@@ -13,7 +13,7 @@
 
 [Hyperlink Scanner](https://github.com/ramzouza/Simple-Camera/wiki/Hyperlink-Scanner)
 
-[Main UI Overall] (https://github.com/ramzouza/Simple-Camera/wiki/Main-UI-Overall)
+[Main UI Overall](https://github.com/ramzouza/Simple-Camera/wiki/Main-UI-Overall)
 
 
 ## Architecture
