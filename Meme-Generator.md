@@ -31,7 +31,7 @@ Ideal Time: 10 hours
 |9|Meme text (fragment) can be moved/personalized | moves  | moved| pass  |
 |10|Click on 'save' options | confirmation appears| appeared| pass  |
 |11|Click on 'back' options | closes and redirects back to SmartHub| closed and redirected| pass  |
-|11|View gallery and assert that meme was saved | meme saves to gallery| meme saved| pass  |
+|12|View gallery and assert that meme was saved | meme saves to gallery| meme saved| pass  |
 
 ## Demo Steps
 1. Open application.
