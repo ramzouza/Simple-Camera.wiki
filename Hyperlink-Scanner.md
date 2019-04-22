@@ -8,7 +8,7 @@ Name: Hyperlink Scanner
 
 Story: As a camera user, I want to be able to scan and detect any hyperlink so that I can visit that link without typing it in.
 
-Story Points: 10
+Story Points: 15
 
 Priority: Low
 
