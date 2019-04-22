@@ -8,13 +8,13 @@ Name: Editing Main UI Overall
 
 Story: As a camera user, I want to be able to access a set of lenses, take pictures adjust the settings of the camera, and look at the picture gallery   
 
-Story Points: 5
+Story Points: 10
 
 Priority: low
 
 Risk: High
 
-Ideal Time: 4 hours 
+Ideal Time: 8 hours 
  
 ## Unit Tests
 
