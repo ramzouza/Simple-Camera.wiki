@@ -23,10 +23,10 @@ Ideal Time: 10 hours
 |1|Open SimpleCamera application|  opens      | opened | pass |
 |2|Click the settings icon (gear)| opens       | opened  | pass  |
 |3|Click the SmartHub icon | opens       |  opened | pass  |
-|4|Select the meme generator lens|  opens | opened  |pass   |
-|5|Click on 'add text' option| opens     | opened | pass  |
-|6|Pop-up appears with text input, previews of fonts and button| pops up (user input) | appears  |  pass |
-|7|User enters text, selects font and clicks 'done' | pop up disappears        | disappeared | pass  |
+|4|Select the meme generator lens|  opens | opened  | pass |
+|5|Click on 'add text' option| pop-up opens     | opened | pass  |
+|6|Pop-up appears with text input, previews of fonts and button| pop-up enables user input | enabled  |  pass |
+|7|User enters text, selects font and clicks 'done' | pop up disappears | disappeared | pass  |
 |8|Meme text appears on image | text fragment appears      | appeared | pass  |
 |9|Meme text (fragment) can be moved/personalized | moves  | moved| pass  |
 |10|Click on 'save' options | confirmation appears| appeared| pass  |
