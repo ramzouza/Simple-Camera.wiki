@@ -25,12 +25,10 @@
 
 
 ## Misc
-[Issues Template](https://github.com/ramzouza/Simple-Camera/wiki/Issues-Template)
-
 [Useful Links](https://github.com/ramzouza/Simple-Camera/wiki/Useful-Links)
-
-[Minutes](https://github.com/ramzouza/Simple-Camera/wiki/Minutes)
 
 [Important information](https://github.com/ramzouza/Simple-Camera/wiki/Important-Information)
 
 [Android Performance Monitoring](https://github.com/ramzouza/Simple-Camera/wiki/Android-Performance-Monitoring)
+
+[Travis CI Script 'Travy'](https://github.com/ramzouza/Simple-Camera/wiki/Travis-CI-Script-%22Travy%22)
