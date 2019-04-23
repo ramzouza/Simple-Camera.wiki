@@ -9,6 +9,9 @@ A small flask script which connects to a Travis CI project, checking for the sta
 }
 ```
 
+## Images of Service in action
+https://imgur.com/a/3AI0X9n
+
 ## Travy Set up
 ```
 >>> cd travy
@@ -105,6 +108,3 @@ Running on http://0.0.0.0:5003/
   }
 }
 ```
-
-## Images of Service in action
-https://imgur.com/a/3AI0X9n
