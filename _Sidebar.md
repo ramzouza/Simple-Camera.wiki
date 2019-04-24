@@ -23,7 +23,7 @@
 
 [Architecture (Release 2)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Release-2))
 
-[Architecture (Release 3)]()
+[Architecture (Release 3)](https://github.com/ramzouza/Simple-Camera/wiki/Architecture-(Release-3))
 
 
 ## Misc
